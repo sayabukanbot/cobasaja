@@ -1,5 +1,5 @@
-[
-	{
+{
+	"contacts": [{
 		"id": "93ad6070-c92b-11e8-b02f-cbfa15db428b",
 		"firstName": "Bilbo",
 		"lastName": "Baggins",
@@ -11,7 +11,7 @@
 		"lastName": "Skywalker",
 		"age": 20,
 		"photo": "N/A"
-	}
-]
+	}]
+}
 
 
